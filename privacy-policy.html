@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Brain Flip — Privacy Policy</title>
+<style>
+  :root {
+    --bg: #f8f4e9;
+    --card: #ffffff;
+    --text: #22221e;
+    --muted: #6f6b5e;
+    --accent: #2864e8;
+    --accent-ink: #15245e;
+    --border: #22221e;
+    --highlight: #eef6c9;
+    --flag-bg: #fde3da;
+    --flag-border: #f15b35;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1c1a16;
+      --card: #262319;
+      --text: #f8f4e9;
+      --muted: #b8b2a0;
+      --accent: #8fb0ff;
+      --accent-ink: #eef3ff;
+      --border: #4a4536;
+      --highlight: #3a3f22;
+      --flag-bg: #3a251e;
+      --flag-border: #f15b35;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 32px 20px 80px;
+  }
+  header.page-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+  }
+  h1 { font-size: 1.5rem; margin: 0 0 4px; }
+  .updated { color: var(--muted); font-size: 0.9rem; margin: 0 0 24px; }
+  .lang-toggle {
+    display: inline-flex;
+    border: 2px solid var(--border);
+    border-radius: 999px;
+    overflow: hidden;
+  }
+  .lang-toggle button {
+    appearance: none;
+    border: none;
+    background: transparent;
+    color: var(--text);
+    padding: 8px 16px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .lang-toggle button[aria-pressed="true"] {
+    background: var(--accent);
+    color: #fff;
+  }
+  section.card {
+    background: var(--card);
+    border: 2px solid var(--border);
+    border-radius: 20px;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+  }
+  h2 { font-size: 1.05rem; margin: 0 0 10px; }
+  p { margin: 0 0 10px; }
+  ul { margin: 0 0 10px; padding-inline-start: 22px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); font-weight: 600; }
+  .placeholder {
+    background: var(--flag-bg);
+    border: 2px dashed var(--flag-border);
+    border-radius: 10px;
+    padding: 1px 8px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  [dir="rtl"] { text-align: right; }
+  [data-lang="ar"] { display: none; }
+  [data-lang="en"] { display: block; }
+  body.lang-ar [data-lang="en"] { display: none; }
+  body.lang-ar [data-lang="ar"] { display: block; }
+  footer { color: var(--muted); font-size: 0.85rem; margin-top: 28px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="page-head">
+    <div>
+      <h1>Brain Flip — Privacy Policy</h1>
+      <p class="updated">Last updated: November 10, 2026</p>
+    </div>
+    <div class="lang-toggle" role="group" aria-label="Language">
+      <button type="button" data-set-lang="en" aria-pressed="true">English</button>
+      <button type="button" data-set-lang="ar" aria-pressed="false">العربية</button>
+    </div>
+  </header>
+
+  <!-- ======================= ENGLISH ======================= -->
+  <div data-lang="en">
+
+    <section class="card">
+      <p>This policy explains what happens with your data when you use <strong>Brain Flip</strong>, a quick reflex-and-attention game for iOS. Brain Flip does not require you to create an account or sign in. All gameplay works fully offline and stays entirely on your device. The one exception is advertising, described below.</p>
+      <p>Controller / developer contact: <a href="mailto:lamha.app.support@gmail.com">lamha.app.support@gmail.com</a></p>
+    </section>
+
+    <section class="card">
+      <h2>Data that stays only on your device</h2>
+      <p>Brain Flip stores the following directly on your device, using standard app storage. None of it is ever sent anywhere:</p>
+      <ul>
+        <li>Your personal best score</li>
+        <li>Sound, haptics, and reduced-motion preferences</li>
+        <li>Your chosen app language (Arabic/English)</li>
+        <li>How many runs you've started (used only to decide whether to show the one-time instructions dialog)</li>
+      </ul>
+      <p>Uninstalling the app, or clearing its data from your device's settings, permanently deletes all of this from your device. We have no copy of it anywhere. If you use iCloud Backup, this data may be included in that backup like any other app's data on your device — that backup is created and controlled by your device and your own Apple account, not by Brain Flip.</p>
+    </section>
+
+    <section class="card">
+      <h2>Advertising (Unity Ads)</h2>
+      <p>Brain Flip shows occasional ads, served by <strong>Unity Ads</strong> (Unity Technologies, via the Unity Ads iOS SDK):</p>
+      <ul>
+        <li>A short interstitial (full-screen) ad may appear between runs — never during gameplay itself.</li>
+        <li>Rewarded video ads are optional: you can choose to watch one to continue a run after losing (up to twice per run). Nothing of this kind is ever shown without you choosing to watch it for that reward.</li>
+      </ul>
+      <p>Brain Flip asks for <strong>App Tracking Transparency (ATT)</strong> permission the first time it needs to request an ad. Your choice is passed directly to Unity Ads' SDK as a consent signal: allowing it lets Unity use your device's advertising identifier for cross-app ad personalization and measurement; declining means non-personalized ads instead. Declining never affects gameplay in any way. Where legally required (for example in the EEA and UK), Unity Ads shows its own built-in consent prompt automatically, independent of anything Brain Flip's own code does.</p>
+      <p>According to Unity's own published disclosure for this SDK, it may process: a device identifier (linked to ATT, as above, for advertising/tracking/analytics); a non-personal app-install identifier (for basic app functionality); coarse, country-level location (for regulatory compliance and ad targeting — Brain Flip itself never requests or reads your device's GPS location); general advertising-interaction data (impressions, clicks, completions — to serve, measure, and prevent fraud on ads); and general device/performance information such as device model, screen size, connection type, and SDK initialization performance (for app functionality and to improve the SDK). None of this is read, stored, or used by Brain Flip's own code — it is handled entirely by Unity's SDK once your consent/tracking choice is known. Unity's relevant policies: <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity Privacy Policy</a> and <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">Unity's Game Player and App User Privacy Policy</a>.</p>
+      <p>Brain Flip does not currently use any other advertising network, and does not currently have an Android release.</p>
+      <p><strong>Reporting an ad:</strong> if you see an ad that seems inappropriate, offensive, or otherwise problematic, you can report it from within the app — open <strong>Settings</strong> and tap <strong>"Report an ad"</strong> — or email us directly at <a href="mailto:lamha.app.support@gmail.com">lamha.app.support@gmail.com</a> with what you saw and roughly when.</p>
+    </section>
+
+    <section class="card">
+      <h2>Children's privacy</h2>
+      <p>Brain Flip is a general-audience game and is not directed at children. We do not knowingly collect personal information from children through the app. If you believe a child has provided us with personal information, contact us at the email below and we will address it.</p>
+    </section>
+
+    <section class="card">
+      <h2>Your choices</h2>
+      <ul>
+        <li>Clear or delete local data on your device at any time by clearing the app's storage or uninstalling it.</li>
+        <li>Decline App Tracking Transparency, or review your ad-consent choice where a privacy-options control is shown (Settings → "Privacy & ads options"), without affecting gameplay.</li>
+        <li>Report an ad from Settings → "Report an ad," or by emailing us directly.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Changes to this policy</h2>
+      <p>We may update this policy as the app changes. Material changes will be reflected by updating the date at the top of this page.</p>
+    </section>
+
+    <section class="card">
+      <h2>Contact</h2>
+      <p>Questions about this policy or Brain Flip's data practices: <a href="mailto:lamha.app.support@gmail.com">lamha.app.support@gmail.com</a></p>
+    </section>
+
+  </div>
+
+  <!-- ======================= ARABIC ======================= -->
+  <div data-lang="ar" dir="rtl" lang="ar">
+
+    <section class="card">
+      <p>توضّح هذه السياسة ما يحدث لبياناتك عند استخدام <strong>Brain Flip</strong>، لعبة سريعة لتدريب رد الفعل والتركيز على iOS. لا تتطلب Brain Flip إنشاء حساب أو تسجيل الدخول. تعمل اللعبة بالكامل دون إنترنت وتبقى بيانات اللعب على جهازك فقط. الاستثناء الوحيد هو الإعلانات، الموضّحة أدناه.</p>
+      <p>جهة التواصل الخاصة بالمطوّر: <a href="mailto:lamha.app.support@gmail.com">lamha.app.support@gmail.com</a></p>
+    </section>
+
+    <section class="card">
+      <h2>البيانات التي تبقى على جهازك فقط</h2>
+      <p>تخزّن Brain Flip ما يلي مباشرة على جهازك، باستخدام مساحة التخزين المعتادة للتطبيق. لا يُرسل أي منها إلى أي مكان أبدًا:</p>
+      <ul>
+        <li>أفضل نتيجة حققتها</li>
+        <li>تفضيلات الصوت والاستجابة اللمسية وتقليل الحركة</li>
+        <li>لغة التطبيق التي اخترتها (عربي/إنجليزي)</li>
+        <li>عدد المرات التي بدأت فيها جولة (يُستخدم فقط لتحديد ما إذا كان يجب إظهار نافذة التعليمات التي تظهر مرة واحدة)</li>
+      </ul>
+      <p>حذف التطبيق، أو مسح بياناته من إعدادات جهازك، يحذف كل ما سبق نهائيًا من جهازك. لا نحتفظ بأي نسخة منه في أي مكان آخر. إذا كنت تستخدم ميزة iCloud Backup، فقد تُدرَج هذه البيانات ضمن تلك النسخة الاحتياطية شأنها شأن بيانات أي تطبيق آخر على جهازك — تُنشأ هذه النسخة ويتحكم بها جهازك وحسابك في Apple، لا Brain Flip.</p>
+    </section>
+
+    <section class="card">
+      <h2>الإعلانات (Unity Ads)</h2>
+      <p>تعرض Brain Flip إعلانات أحيانًا، تقدّمها <strong>Unity Ads</strong> (من Unity Technologies، عبر حزمة Unity Ads لنظام iOS):</p>
+      <ul>
+        <li>قد يظهر إعلان بيني قصير (ملء الشاشة) بين الجولات — لا يظهر أبدًا خلال اللعب نفسه.</li>
+        <li>إعلانات الفيديو المُجزية اختيارية: يمكنك اختيار مشاهدة إعلان لمتابعة الجولة بعد الخسارة (بحد أقصى مرتين في كل جولة). لا يُعرض أي إعلان من هذا النوع دون أن تختار مشاهدته للحصول على تلك المكافأة.</li>
+      </ul>
+      <p>تطلب Brain Flip إذن <strong>"App Tracking Transparency" (ATT)</strong> في أول مرة تحتاج فيها إلى طلب إعلان. يُمرَّر اختيارك مباشرة إلى حزمة Unity Ads كإشارة موافقة: السماح يتيح لـ Unity استخدام معرّف الإعلانات الخاص بجهازك لتخصيص الإعلانات وقياسها عبر التطبيقات؛ والرفض يعني إعلانات غير مخصّصة بدلًا من ذلك. الرفض لا يؤثر أبدًا على تجربة اللعب بأي شكل. في الحالات التي يتطلبها القانون (مثل المنطقة الاقتصادية الأوروبية والمملكة المتحدة)، تعرض Unity Ads نموذج موافقة خاصًا بها تلقائيًا، بشكل مستقل عن أي شيء تقوم به شيفرة Brain Flip نفسها.</p>
+      <p>وفقًا للإفصاح المنشور من Unity عن هذه الحزمة، قد تعالج: معرّف جهاز (مرتبط بإذن ATT كما سبق، لأغراض الإعلانات والتتبع والتحليلات)؛ معرّف تثبيت غير شخصي (لوظائف التطبيق الأساسية)؛ موقع عام على مستوى الدولة (للامتثال التنظيمي واستهداف الإعلانات — لا تطلب Brain Flip نفسها ولا تقرأ موقع GPS الخاص بجهازك على الإطلاق)؛ بيانات عامة عن التفاعل مع الإعلانات (مشاهدات، نقرات، إكمال المشاهدة — لعرض الإعلانات وقياسها ومنع الاحتيال)؛ ومعلومات عامة عن الجهاز والأداء مثل طراز الجهاز وحجم الشاشة ونوع الاتصال وأداء بدء تشغيل الحزمة (لوظائف التطبيق ولتحسين الحزمة). لا تقرأ شيفرة Brain Flip نفسها أيًا من هذه البيانات ولا تخزّنها — تتولى ذلك بالكامل حزمة Unity بعد معرفة اختيارك في الموافقة أو التتبع. سياسات Unity ذات الصلة: <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">سياسة خصوصية Unity</a> و<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">سياسة خصوصية لاعبي ومستخدمي تطبيقات Unity</a>.</p>
+      <p>لا تستخدم Brain Flip حاليًا أي شبكة إعلانية أخرى، ولا تتوفر حاليًا نسخة لنظام Android.</p>
+      <p><strong>الإبلاغ عن إعلان:</strong> إذا شاهدت إعلانًا يبدو غير لائق أو مسيئًا أو مشكلة بأي شكل آخر، يمكنك الإبلاغ عنه من داخل التطبيق — افتح <strong>الإعدادات</strong> واضغط <strong>«الإبلاغ عن إعلان»</strong> — أو راسلنا مباشرة على <a href="mailto:lamha.app.support@gmail.com">lamha.app.support@gmail.com</a> مع وصف ما شاهدته والوقت التقريبي.</p>
+    </section>
+
+    <section class="card">
+      <h2>خصوصية الأطفال</h2>
+      <p>Brain Flip لعبة عامة غير موجّهة للأطفال. لا نجمع عمدًا أي معلومات شخصية عن الأطفال من خلال التطبيق. إذا كنت تعتقد أن طفلًا قد زوّدنا بمعلومات شخصية، يُرجى التواصل معنا عبر البريد الإلكتروني أدناه وسنتعامل مع الأمر.</p>
+    </section>
+
+    <section class="card">
+      <h2>اختياراتك</h2>
+      <ul>
+        <li>مسح أو حذف البيانات المحلية على جهازك في أي وقت بمسح بيانات التطبيق أو إزالته.</li>
+        <li>رفض إذن App Tracking Transparency، أو مراجعة اختيار موافقتك على الإعلانات حيث يظهر خيار "خيارات الخصوصية" (الإعدادات ← «خيارات الخصوصية والإعلانات»)، دون أي تأثير على تجربة اللعب.</li>
+        <li>الإبلاغ عن إعلان من الإعدادات ← «الإبلاغ عن إعلان»، أو بمراسلتنا مباشرة.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>التغييرات على هذه السياسة</h2>
+      <p>قد نحدّث هذه السياسة مع تطوّر التطبيق. سيتم توضيح أي تغييرات جوهرية بتحديث التاريخ في أعلى هذه الصفحة.</p>
+    </section>
+
+    <section class="card">
+      <h2>التواصل</h2>
+      <p>لأي استفسار حول هذه السياسة أو ممارسات Brain Flip في التعامل مع البيانات: <a href="mailto:lamha.app.support@gmail.com">lamha.app.support@gmail.com</a></p>
+    </section>
+
+  </div>
+
+  <footer>Brain Flip — com.talakhbot.app</footer>
+</div>
+
+<script>
+  (function () {
+    var buttons = document.querySelectorAll('[data-set-lang]');
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var lang = btn.getAttribute('data-set-lang');
+        document.body.classList.toggle('lang-ar', lang === 'ar');
+        document.documentElement.lang = lang;
+        buttons.forEach(function (b) {
+          b.setAttribute('aria-pressed', String(b === btn));
+        });
+      });
+    });
+  })();
+</script>
+</body>
+</html>

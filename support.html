@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Brain Flip — Support</title>
+<style>
+  :root {
+    --bg: #f8f4e9;
+    --card: #ffffff;
+    --text: #22221e;
+    --muted: #6f6b5e;
+    --accent: #2864e8;
+    --border: #22221e;
+    --flag-bg: #fde3da;
+    --flag-border: #f15b35;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1c1a16;
+      --card: #262319;
+      --text: #f8f4e9;
+      --muted: #b8b2a0;
+      --accent: #8fb0ff;
+      --border: #4a4536;
+      --flag-bg: #3a251e;
+      --flag-border: #f15b35;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 32px 20px 80px;
+  }
+  header.page-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+  }
+  h1 { font-size: 1.5rem; margin: 0 0 4px; }
+  .updated { color: var(--muted); font-size: 0.9rem; margin: 0 0 24px; }
+  .lang-toggle {
+    display: inline-flex;
+    border: 2px solid var(--border);
+    border-radius: 999px;
+    overflow: hidden;
+  }
+  .lang-toggle button {
+    appearance: none;
+    border: none;
+    background: transparent;
+    color: var(--text);
+    padding: 8px 16px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .lang-toggle button[aria-pressed="true"] {
+    background: var(--accent);
+    color: #fff;
+  }
+  section.card {
+    background: var(--card);
+    border: 2px solid var(--border);
+    border-radius: 20px;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+  }
+  h2 { font-size: 1.05rem; margin: 0 0 10px; }
+  p { margin: 0 0 10px; }
+  ul { margin: 0 0 10px; padding-inline-start: 22px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); font-weight: 600; }
+  .placeholder {
+    background: var(--flag-bg);
+    border: 2px dashed var(--flag-border);
+    border-radius: 10px;
+    padding: 1px 8px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  [dir="rtl"] { text-align: right; }
+  [data-lang="ar"] { display: none; }
+  [data-lang="en"] { display: block; }
+  body.lang-ar [data-lang="en"] { display: none; }
+  body.lang-ar [data-lang="ar"] { display: block; }
+  footer { color: var(--muted); font-size: 0.85rem; margin-top: 28px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="page-head">
+    <div>
+      <h1>Brain Flip — Support</h1>
+      <p class="updated">Last updated: November 10, 2026</p>
+    </div>
+    <div class="lang-toggle" role="group" aria-label="Language">
+      <button type="button" data-set-lang="en" aria-pressed="true">English</button>
+      <button type="button" data-set-lang="ar" aria-pressed="false">العربية</button>
+    </div>
+  </header>
+
+  <!-- ======================= ENGLISH ======================= -->
+  <div data-lang="en">
+
+    <section class="card">
+      <p>Need help with <strong>Brain Flip</strong>, have a problem to report, or a question about ads? This page covers the most common cases. For anything else, contact us directly: <a href="mailto:lamha.app.support@gmail.com">lamha.app.support@gmail.com</a>.</p>
+    </section>
+
+    <section class="card">
+      <h2>Reporting a problem</h2>
+      <p>Email us with a short description of what happened. Including the details below helps us fix it faster:</p>
+      <ul>
+        <li><strong>App version</strong> — open the <strong>Settings</strong> app → <strong>General</strong> → <strong>iPhone Storage</strong>, scroll to <strong>Brain Flip</strong> and tap it; the version number is shown there.</li>
+        <li><strong>Device and iOS version</strong> — <strong>Settings</strong> → <strong>General</strong> → <strong>About</strong> (shows your device model and iOS version).</li>
+        <li><strong>What happened</strong> — what you were doing, what you expected, and what happened instead. A screenshot helps if the issue is visual.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Ads &amp; continuing a run</h2>
+      <p>After losing a run, you may be offered the chance to watch a short rewarded video ad (via Unity Ads) to continue from where you left off — up to twice per run. If an ad isn't available right at that moment (for example, no internet connection, or no ad finished loading in time), the offer may not appear, or watching it may not complete successfully. This depends on Unity Ads having an ad ready to show, and isn't something Brain Flip can force. If this keeps happening, check your connection and try again in a moment.</p>
+      <p>A short interstitial (full-screen) ad may also appear occasionally between runs — this is unrelated to continuing a run and needs no action from you.</p>
+      <p><strong>Reporting an inappropriate ad:</strong> open <strong>Settings</strong> and tap <strong>"Report an ad,"</strong> or email us directly with what you saw and roughly when — <a href="mailto:lamha.app.support@gmail.com">lamha.app.support@gmail.com</a>.</p>
+    </section>
+
+    <section class="card">
+      <h2>Privacy</h2>
+      <p>For details on what data Brain Flip and Unity Ads each handle, see our <a href="privacy-policy.html">Privacy Policy</a>.</p>
+    </section>
+
+    <section class="card">
+      <h2>Contact</h2>
+      <p>For anything not covered here: <a href="mailto:lamha.app.support@gmail.com">lamha.app.support@gmail.com</a></p>
+    </section>
+
+  </div>
+
+  <!-- ======================= ARABIC ======================= -->
+  <div data-lang="ar" dir="rtl" lang="ar">
+
+    <section class="card">
+      <p>تحتاج مساعدة بخصوص <strong>Brain Flip</strong>، أو تريد الإبلاغ عن مشكلة، أو لديك سؤال حول الإعلانات؟ تغطي هذه الصفحة الحالات الأكثر شيوعًا. لأي أمر آخر، تواصل معنا مباشرة: <a href="mailto:lamha.app.support@gmail.com">lamha.app.support@gmail.com</a>.</p>
+    </section>
+
+    <section class="card">
+      <h2>الإبلاغ عن مشكلة</h2>
+      <p>راسلنا مع وصف مختصر لما حدث. تضمين التفاصيل التالية يساعدنا على حل المشكلة بشكل أسرع:</p>
+      <ul>
+        <li><strong>إصدار التطبيق</strong> — افتح تطبيق <strong>الإعدادات</strong> ← <strong>عام</strong> ← <strong>مساحة تخزين iPhone</strong>، ثم مرّر للأسفل واضغط على <strong>Brain Flip</strong>؛ يظهر رقم الإصدار هناك.</li>
+        <li><strong>الجهاز وإصدار iOS</strong> — <strong>الإعدادات</strong> ← <strong>عام</strong> ← <strong>حول</strong> (يُظهر طراز جهازك وإصدار iOS).</li>
+        <li><strong>ماذا حدث</strong> — ما كنت تفعله، وما كنت تتوقعه، وماذا حدث بدلًا من ذلك. لقطة شاشة تساعد إذا كانت المشكلة تتعلق بما يظهر على الشاشة.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>الإعلانات ومتابعة الجولة</h2>
+      <p>بعد خسارة جولة، قد يُعرض عليك مشاهدة إعلان فيديو قصير مُجزٍ (عبر Unity Ads) لمتابعة الجولة من حيث توقفت — بحد أقصى مرتين في كل جولة. إذا لم يكن هناك إعلان متاح في تلك اللحظة (مثلًا بسبب عدم وجود اتصال بالإنترنت، أو عدم انتهاء تحميل إعلان في الوقت المناسب)، فقد لا يظهر العرض، أو قد لا تكتمل مشاهدته بنجاح. يعتمد هذا على توفّر إعلان جاهز من Unity Ads، وهو أمر لا تستطيع Brain Flip التحكم فيه. إذا استمرت المشكلة، تحقق من اتصالك وحاول مرة أخرى بعد قليل.</p>
+      <p>قد يظهر أيضًا إعلان بيني قصير (ملء الشاشة) من وقت لآخر بين الجولات — لا علاقة لهذا بمتابعة الجولة ولا يتطلب أي إجراء منك.</p>
+      <p><strong>الإبلاغ عن إعلان غير لائق:</strong> افتح <strong>الإعدادات</strong> واضغط <strong>«الإبلاغ عن إعلان»</strong>، أو راسلنا مباشرة مع وصف ما شاهدته والوقت التقريبي — <a href="mailto:lamha.app.support@gmail.com">lamha.app.support@gmail.com</a>.</p>
+    </section>
+
+    <section class="card">
+      <h2>الخصوصية</h2>
+      <p>لمعرفة تفاصيل البيانات التي تتعامل معها كل من Brain Flip و Unity Ads، راجع <a href="privacy-policy.html">سياسة الخصوصية</a>.</p>
+    </section>
+
+    <section class="card">
+      <h2>التواصل</h2>
+      <p>لأي أمر غير مذكور هنا: <a href="mailto:lamha.app.support@gmail.com">lamha.app.support@gmail.com</a></p>
+    </section>
+
+  </div>
+
+  <footer>Brain Flip — com.talakhbot.app</footer>
+</div>
+
+<script>
+  (function () {
+    var buttons = document.querySelectorAll('[data-set-lang]');
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var lang = btn.getAttribute('data-set-lang');
+        document.body.classList.toggle('lang-ar', lang === 'ar');
+        document.documentElement.lang = lang;
+        buttons.forEach(function (b) {
+          b.setAttribute('aria-pressed', String(b === btn));
+        });
+      });
+    });
+  })();
+</script>
+</body>
+</html>
